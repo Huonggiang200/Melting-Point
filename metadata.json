@@ -1,0 +1,6 @@
+{
+  "name": "Melting Point",
+  "description": "A cinematic digital experience for Melting Point Ice Cream, celebrating craftsmanship, memory, and the science of stillness through emotional storytelling and atmospheric design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
