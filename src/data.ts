@@ -1,4 +1,7 @@
 import { Chapter, Flavor } from "./types";
+import flavorPistachioImg from "./assets/images/flavor_pistachio_1784449793757.jpg";
+import flavorCaramelImg from "./assets/images/flavor_caramel_1784449803763.jpg";
+import flavorStrawberryImg from "./assets/images/flavor_strawberry_1784449815122.jpg";
 
 export const FLAVORS: Flavor[] = [
   {
@@ -9,7 +12,7 @@ export const FLAVORS: Flavor[] = [
     pairing: "A crisp white wine or a double espresso.",
     temperature: "-12°C",
     origin: "Sicily, Italy",
-    image: "/src/assets/images/flavor_pistachio_1784449793757.jpg",
+    image: flavorPistachioImg,
     notes: "Earthy, Nutty, Velvety",
     color: "#7DA081"
   },
@@ -21,7 +24,7 @@ export const FLAVORS: Flavor[] = [
     pairing: "Warm apple crumble or a dark stout.",
     temperature: "-11.5°C",
     origin: "Cornwall, UK",
-    image: "/src/assets/images/flavor_caramel_1784449803763.jpg",
+    image: flavorCaramelImg,
     notes: "Sweet, Salty, Rich",
     color: "#D8A35F"
   },
@@ -33,7 +36,7 @@ export const FLAVORS: Flavor[] = [
     pairing: "Fresh mint or a glass of Champagne.",
     temperature: "-12.5°C",
     origin: "Leeds, UK",
-    image: "/src/assets/images/flavor_strawberry_1784449815122.jpg",
+    image: flavorStrawberryImg,
     notes: "Bright, Fruity, Floral",
     color: "#F8AFC9"
   }

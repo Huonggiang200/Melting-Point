@@ -1,23 +1,26 @@
 import { motion, useScroll, useTransform, useReducedMotion } from "motion/react";
 import { useRef } from "react";
+import macroMeltImg from "../assets/images/macro_melt_1784449781754.jpg";
+import heroIceCreamImg from "../assets/images/hero_ice_cream_1784449767484.jpg";
+import conePistachioImg from "../assets/images/cone_pistachio_1784455033809.jpg";
 
 const CHAPTERS = [
   {
     title: "The Sourcing",
     desc: "Traveling to the edge of the map for the rarest botanicals.",
-    image: "/src/assets/images/macro_melt_1784449781754.jpg",
+    image: macroMeltImg,
     origin: "Madagascar"
   },
   {
     title: "The Infusion",
     desc: "48 hours of slow-cold steeping to extract the soul of the ingredient.",
-    image: "/src/assets/images/hero_ice_cream_1784449767484.jpg",
+    image: heroIceCreamImg,
     origin: "The Lab"
   },
   {
     title: "The Crystallization",
     desc: "Precision cooling at molecular speeds to ensure silk-like texture.",
-    image: "/src/assets/images/cone_pistachio_1784455033809.jpg",
+    image: conePistachioImg,
     origin: "Sub-Zero"
   }
 ];

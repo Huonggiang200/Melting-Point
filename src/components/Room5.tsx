@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { useRef } from "react";
+import polaroidMemoriesImg from "../assets/images/polaroid_memories_1784449826640.jpg";
 
 const REVIEWS = [
   { text: "Tastes like my childhood summers in the Lake District. Pure joy.", author: "Elena R.", rotation: -5, x: -15, y: -10 },
@@ -56,7 +57,7 @@ export default function Room5() {
               <div className="bg-espresso p-4 pb-12 shadow-[0_30px_60px_rgba(0,0,0,0.5)] border border-cream/10 w-64 md:w-80 backdrop-blur-sm">
                 <div className="aspect-square bg-cream/5 mb-6 overflow-hidden relative">
                   <img 
-                    src="/src/assets/images/polaroid_memories_1784449826640.jpg" 
+                    src={polaroidMemoriesImg} 
                     alt="Memory"
                     className="w-full h-full object-cover grayscale contrast-125 opacity-60"
                   />

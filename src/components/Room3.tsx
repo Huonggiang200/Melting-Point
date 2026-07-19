@@ -1,11 +1,15 @@
 import { motion, useScroll, useTransform, useReducedMotion } from "motion/react";
 import { useRef } from "react";
+import editorialVanillaFlowerImg from "../assets/images/editorial_vanilla_flower_1784455990908.jpg";
+import ingredientStrawberrySingleImg from "../assets/images/ingredient_strawberry_single_1784449986420.jpg";
+import ingredientPistachioSingleImg from "../assets/images/ingredient_pistachio_single_1784450000012.jpg";
+import editorialChocolateMacroImg from "../assets/images/editorial_chocolate_macro_1784455973690.jpg";
 
 const INGREDIENTS = [
   {
     name: "Bourbon Vanilla",
     origin: "Madagascar",
-    image: "/src/assets/images/editorial_vanilla_flower_1784455990908.jpg",
+    image: editorialVanillaFlowerImg,
     poem: "Chosen not because it is sweeter, but because it leaves warmth behind.",
     reason: "Sourced from the Sava region, where the orchids are pollinated by hand at dawn.",
     pairing: "Pairs perfectly with Smoked Sea Salt and Cold Brew.",
@@ -14,7 +18,7 @@ const INGREDIENTS = [
   {
     name: "Wild Strawberry",
     origin: "Hampshire",
-    image: "/src/assets/images/ingredient_strawberry_single_1784449986420.jpg",
+    image: ingredientStrawberrySingleImg,
     poem: "Picked at its brightest moment, before sweetness quietly fades.",
     reason: "Tiny, concentrated bursts of flavor that only appear for three weeks in June.",
     pairing: "Best enjoyed alongside Fresh Basil and Balsamic Reduction.",
@@ -23,7 +27,7 @@ const INGREDIENTS = [
   {
     name: "Roasted Pistachio",
     origin: "Bronte, Sicily",
-    image: "/src/assets/images/ingredient_pistachio_single_1784450000012.jpg",
+    image: ingredientPistachioSingleImg,
     poem: "Grown in volcanic soil, capturing the intensity of the earth.",
     reason: "The 'Green Gold' of Sicily, harvested every two years to ensure depth.",
     pairing: "Complements Dark Honey and Roasted Almonds.",
@@ -32,7 +36,7 @@ const INGREDIENTS = [
   {
     name: "Single-Origin Chocolate",
     origin: "Ecuador",
-    image: "/src/assets/images/editorial_chocolate_macro_1784455973690.jpg",
+    image: editorialChocolateMacroImg,
     poem: "Deep enough to stay with you, long after the last spoonful.",
     reason: "Arriba Nacional cacao beans, offering rare floral notes and a velvet finish.",
     pairing: "Divine with Espresso and Caramelized Orange.",

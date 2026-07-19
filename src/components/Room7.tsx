@@ -1,12 +1,18 @@
 import { motion } from "motion/react";
+import heroIceCreamImg from "../assets/images/hero_ice_cream_1784449767484.jpg";
+import macroMeltImg from "../assets/images/macro_melt_1784449781754.jpg";
+import flavorPistachioImg from "../assets/images/flavor_pistachio_1784449793757.jpg";
+import flavorCaramelImg from "../assets/images/flavor_caramel_1784449803763.jpg";
+import flavorStrawberryImg from "../assets/images/flavor_strawberry_1784449815122.jpg";
+import polaroidMemoriesImg from "../assets/images/polaroid_memories_1784449826640.jpg";
 
 const IMAGES = [
-  "/src/assets/images/hero_ice_cream_1784449767484.jpg",
-  "/src/assets/images/macro_melt_1784449781754.jpg",
-  "/src/assets/images/flavor_pistachio_1784449793757.jpg",
-  "/src/assets/images/flavor_caramel_1784449803763.jpg",
-  "/src/assets/images/flavor_strawberry_1784449815122.jpg",
-  "/src/assets/images/polaroid_memories_1784449826640.jpg",
+  heroIceCreamImg,
+  macroMeltImg,
+  flavorPistachioImg,
+  flavorCaramelImg,
+  flavorStrawberryImg,
+  polaroidMemoriesImg,
 ];
 
 export default function Room7() {

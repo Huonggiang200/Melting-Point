@@ -1,5 +1,6 @@
 import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
+import macroMeltImg from "../assets/images/macro_melt_1784449781754.jpg";
 
 export default function Room1() {
   const ref = useRef<HTMLDivElement>(null);
@@ -15,7 +16,7 @@ export default function Room1() {
     <section ref={ref} className="relative h-screen w-full flex items-center justify-center overflow-hidden bg-espresso">
       <motion.div style={{ scale, opacity }} className="absolute inset-0 z-0">
         <img 
-          src="/src/assets/images/macro_melt_1784449781754.jpg" 
+          src={macroMeltImg} 
           alt="Macro Melt"
           className="w-full h-full object-cover opacity-80"
         />

@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import vintagePostcardImg from "../assets/images/vintage_postcard_1784449836561.jpg";
 
 export default function Room6() {
   return (
@@ -32,7 +33,7 @@ export default function Room6() {
             {/* Map Side (Cinematic representation) */}
             <div className="md:col-span-7 relative h-full bg-cream/5 rounded-sm overflow-hidden border border-cream/5 group">
                <img 
-                 src="/src/assets/images/vintage_postcard_1784449836561.jpg" 
+                 src={vintagePostcardImg} 
                  alt="Leeds Map"
                  className="w-full h-full object-cover grayscale opacity-40 group-hover:opacity-60 transition-all duration-[3000ms]"
                />

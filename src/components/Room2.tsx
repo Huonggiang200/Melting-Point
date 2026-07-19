@@ -1,10 +1,13 @@
 import { motion, useScroll, useTransform, useReducedMotion } from "motion/react";
 import { useRef } from "react";
+import iceCreamSundaeImg from "../assets/images/ice_cream_sundae_chocolate_sprinkles_1784459921938.jpg";
+import coneCaramelImg from "../assets/images/cone_caramel_1784455046998.jpg";
+import conePistachioImg from "../assets/images/cone_pistachio_1784455033809.jpg";
 
 const IMAGES = [
-  "/src/assets/images/ice_cream_sundae_chocolate_sprinkles_1784459921938.jpg",
-  "/src/assets/images/cone_caramel_1784455046998.jpg",
-  "/src/assets/images/cone_pistachio_1784455033809.jpg"
+  iceCreamSundaeImg,
+  coneCaramelImg,
+  conePistachioImg
 ];
 
 function GalleryItem({ src, index }: { src: string; index: number }) {

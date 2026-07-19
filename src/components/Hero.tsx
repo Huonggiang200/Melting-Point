@@ -1,5 +1,9 @@
 import { motion, useScroll, useTransform, useReducedMotion } from "motion/react";
 import { useRef } from "react";
+import macroMeltImg from "../assets/images/macro_melt_1784449781754.jpg";
+import conePistachioImg from "../assets/images/cone_pistachio_1784455033809.jpg";
+import coneCaramelImg from "../assets/images/cone_caramel_1784455046998.jpg";
+import coneStrawberryImg from "../assets/images/cone_strawberry_1784455059275.jpg";
 
 function IceCreamElement({ 
   src, 
@@ -118,7 +122,7 @@ export default function Hero() {
           className="absolute inset-0 opacity-15 grayscale contrast-125 scale-110"
         >
           <img 
-            src="/src/assets/images/macro_melt_1784449781754.jpg" 
+            src={macroMeltImg} 
             alt="Atmospheric Depth"
             className="w-full h-full object-cover"
           />
@@ -195,20 +199,20 @@ export default function Hero() {
           {/* Hero Artwork (Middle Layer) - No Mouse Follow */}
           <div className="relative w-full flex items-center justify-center gap-[var(--spacing-fluid-lg)] pointer-events-none">
             <IceCreamElement 
-              src="/src/assets/images/cone_pistachio_1784455033809.jpg" 
+              src={conePistachioImg} 
               delay={0.2} 
               offsetY={0}
               multiplier={0.5}
             />
             <IceCreamElement 
-              src="/src/assets/images/cone_caramel_1784455046998.jpg" 
+              src={coneCaramelImg} 
               delay={0.6} 
               offsetY={-60}
               multiplier={0.8}
               className="scale-125 z-10"
             />
             <IceCreamElement 
-              src="/src/assets/images/cone_strawberry_1784455059275.jpg" 
+              src={coneStrawberryImg} 
               delay={1} 
               offsetY={20}
               multiplier={0.6}
